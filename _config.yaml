@@ -1,7 +1,7 @@
 # site properties and page defaults
 title: COMPASS-PSAAP
 subtitle: 
-description: The Center for Modern Parallel Adaptive Systems Software (COMPASS), is a DOE-funded PSAAP research center focused on developing new systems software for cutting edge HPC systems.
+description: The Center for Optimized Modern Parallel Adaptive System Software (COMPASS) is a DOE-funded PSAAP research center focused on developing new systems software for cutting edge HPC systems.
 header: images/site/background.jpg
 footer: images/site/background.jpg
 proofer: false
